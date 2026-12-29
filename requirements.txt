@@ -1,0 +1,6 @@
+matplotlib>=3.9
+pypdf>=5
+pillow
+resvg-py
+rdkit>=2024.3
+cairosvg>=2.7

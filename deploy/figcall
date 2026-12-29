@@ -1,0 +1,6 @@
+#!/bin/sh
+# ~/bin/figcall in B's WSL (copied by setup_wsl.sh). Code is read live from the deployed repo.
+export FIGKIT_HOME="${FIGKIT_HOME:-/mnt/d/02_AI/Figures}"
+export PYTHONPATH=/mnt/d/02_AI/Projects/ai-draw
+export MPLCONFIGDIR="$HOME/.cache/figkit-mpl"
+exec "$HOME/envs/figkit/bin/python" -m figkit "$@"

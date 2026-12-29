@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+outputs/
+figures/
+.pytest_cache/
+*.egg-info/
+.env
+.env.*
+.remote.toml
+*.key
+*.pem
+secrets.*
+legacy/
